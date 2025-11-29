@@ -1,0 +1,5 @@
+Temperature: 20C - StudentID:12116409
+Temperature: 21C - StudentID:12116409
+Temperature: 22C - StudentID:12116409
+Temperature: 23C - StudentID:12116409
+Temperature: 24C - StudentID:12116409
